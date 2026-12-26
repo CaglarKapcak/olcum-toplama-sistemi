@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest
+amqtt        # yalnızca entegrasyon testi için, deneme amaçlı MQTT sunucusu
