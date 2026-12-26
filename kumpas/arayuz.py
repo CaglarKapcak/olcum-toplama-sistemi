@@ -516,7 +516,7 @@ class AnaPencere(QMainWindow):
     def __init__(self, db: Veritabani, ayarlar: QSettings, mqtt_kullan=True):
         super().__init__()
         self.db, self.ayarlar, self.mqtt_kullan = db, ayarlar, mqtt_kullan
-        self.setWindowTitle(f"Kumpas Ölçüm Toplama Sistemi  v{__version__}")
+        self.setWindowTitle(f"Kumpas Hub — Ölçüm Toplama Sistemi  v{__version__}")
         self.resize(1250, 720)
 
         self.cihazlar = CihazSekmesi(db)

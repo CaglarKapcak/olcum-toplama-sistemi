@@ -1,4 +1,6 @@
-# Kumpas Ölçüm Toplama Sistemi
+<p align="center"><img src="assets/logo.png" width="120" alt="Kumpas Hub"></p>
+
+# Kumpas Hub — Ölçüm Toplama Sistemi
 
 Atölyedeki dijital kumpaslardan Wi-Fi/MQTT ile ölçüm toplayan, parça toleransına göre **UYGUN / RED** işaretleyen,
 SQLite'a kaydeden ve Excel/CSV raporlayan Windows masaüstü uygulaması (Python + PySide6).

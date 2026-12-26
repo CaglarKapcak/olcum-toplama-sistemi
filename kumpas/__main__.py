@@ -5,6 +5,7 @@ import sys
 from pathlib import Path
 
 from PySide6.QtCore import QSettings
+from PySide6.QtGui import QIcon
 
 from .arayuz import AnaPencere, uygulama_olustur
 from .db import Veritabani
@@ -49,6 +50,9 @@ def main(argv=None):
     db = Veritabani(a.db or varsayilan_db_yolu())
     if a.ornek_veri:
         ornek_veri_yukle(db)
+    ikon = Path(__file__).resolve().parent.parent / "assets" / "icon.png"
+    if ikon.exists():
+        app.setWindowIcon(QIcon(str(ikon)))
     pencere = AnaPencere(db, QSettings("Kumpas", "OlcumToplama"), mqtt_kullan=not a.mqtt_yok)
     pencere.show()
     return app.exec()
